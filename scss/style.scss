@@ -1,0 +1,314 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 100%;
+    .card-1{
+        display: flex;
+        
+        .card-1_left{
+            .card-1_left-img{
+                img{
+                    width: 640px;
+                    height: 740px;
+                   
+
+
+                }
+            }
+        }
+        .card-1_right{
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            transform: translateY(20px);
+           
+            h3{
+                font-family: Display;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 50px;
+                leading-trim: NONE;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #000000;
+
+            }
+            p{
+                font-family: Display;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 16px;
+                leading-trim: NONE;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #818181;
+
+            }
+            .input{
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                input{
+                    width: 422px;
+                    height: 60px;
+                    border-radius: 10px;
+                    border: 1px solid #D1D1D1;
+                    padding: 15px;
+                }
+                input ::placeholder{
+                    font-family: Inter;
+                    font-weight: 400;
+                    font-style: Regular;
+                    font-size: 16px;
+                    leading-trim: NONE;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    color: #818181;
+                }
+                
+            }
+            .box{
+                display: flex;
+                align-items: center;
+                
+                .check-box{
+                    width: 30px;
+                    height: 30px;
+                    border-radius: 4px;
+                    border: 1px solid #7754F6;
+                    background-color: #7754F6;
+                }
+                span{
+                        font-family: Display;
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        leading-trim: NONE;
+                        line-height: 100%;
+                        letter-spacing: 0%;
+                        color: #818181;
+                        margin-left: 10px;
+                }
+                .span-2{
+                    font-family: Display;
+                    font-weight: 400;
+                    font-style: Regular;
+                    font-size: 16px;
+                    leading-trim: NONE;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    color: #7754F6;
+                    margin-left: 160px;
+
+
+                }
+            }
+            button{
+                width: 422px;
+                height: 60px;
+                border-radius: 10px;
+                background-color: #7754F6;
+                border: 1px solid #7754F6;
+                font-family: Display;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 16px;
+                leading-trim: NONE;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #FFFFFF;
+
+            }
+            .a{
+                display: flex;
+                h3{
+                    font-family: Display;
+                    font-weight: 400;
+                    font-style: Regular;
+                    font-size: 16px;
+                    leading-trim: NONE;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    color: #818181;
+                }
+                a{
+                    font-family: Display;
+                    font-weight: 500;
+                    font-style: Medium;
+                    font-size: 16px;
+                    leading-trim: NONE;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    color: #7754F6;
+
+                }
+            }
+           .line{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+             div{
+                width: 150px;
+                border: 1px solid #818181;
+            }
+           }
+        }
+    }
+    @media(max-width:447px){
+        .card-1{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+        .card-1_left{
+            display: none;
+            .card-1_left-img{
+                display: none;
+                img{
+                    display: none;
+                   
+                   
+
+
+                }
+            }
+        }
+        .card-1_right{
+          display: flex;
+            h3{
+                font-family: Display;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 25px;
+                leading-trim: NONE;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #000000;
+
+            }
+            p{
+                font-family: Display;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 15px;
+                leading-trim: NONE;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #818181;
+
+            }
+            .input{
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                input{
+                    width: 322px;
+                    height: 60px;
+                    border-radius: 10px;
+                    border: 1px solid #D1D1D1;
+                    padding: 15px;
+                }
+                input ::placeholder{
+                    font-family: Inter;
+                    font-weight: 400;
+                    font-style: Regular;
+                    font-size: 16px;
+                    leading-trim: NONE;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    color: #818181;
+                }
+                
+            }
+            .box{
+                display: flex;
+                align-items: center;
+                
+                .check-box{
+                    width: 30px;
+                    height: 30px;
+                    border-radius: 4px;
+                    border: 1px solid #7754F6;
+                    background-color: #7754F6;
+                }
+                span{
+                        font-family: Display;
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 14px;
+                        leading-trim: NONE;
+                        line-height: 100%;
+                        letter-spacing: 0%;
+                        color: #818181;
+                        margin-left: 10px;
+                }
+                .span-2{
+                    font-family: Display;
+                    font-weight: 400;
+                    font-style: Regular;
+                    font-size: 14px;
+                    leading-trim: NONE;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    color: #7754F6;
+                    margin-left: 80px;
+
+
+                }
+            }
+            button{
+                width: 322px;
+                height: 60px;
+                border-radius: 15px;
+                background-color: #7754F6;
+                border: 1px solid #7754F6;
+                font-family: Display;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 16px;
+                leading-trim: NONE;
+                line-height: 100%;
+                letter-spacing: 0%;
+                color: #FFFFFF;
+
+            }
+            .a{
+                display: flex;
+                h3{
+                    font-family: Display;
+                    font-weight: 400;
+                    font-style: Regular;
+                    font-size: 14px;
+                    leading-trim: NONE;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    color: #818181;
+                }
+                a{
+                    font-family: Display;
+                    font-weight: 500;
+                    font-style: Medium;
+                    font-size: 14px;
+                    leading-trim: NONE;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    color: #7754F6;
+
+                }
+            }
+           .line{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+             div{
+                width: 100px;
+                border: 1px solid #818181;
+            }
+           }
+        }
+    }
+    }
+}
